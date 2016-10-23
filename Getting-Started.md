@@ -7,6 +7,8 @@ There are two versions to choose from:
 
 The CUDA version includes all the functionality of the standard version but can run most machine learning algorithm on the GPU in addition to the CPU. So if you have a supported NVIDIA GPU the CUDA version of _Bright Wire_ is the one to get.
 
+Note: When using the CUDA version, make sure that the /LinearAlgebra/cuda/kernel.cubin file's is copied to the output directory (Properties/Copy To Output Directory).
+
 # Library Design Goals
 The goal of the library is to provide an easy way to train and execute common machine learning algorithms from within the .NET ecosystem. Also, any machine learning algorithm that uses linear algebra (which is the majority) should be executable on the GPU.
 
