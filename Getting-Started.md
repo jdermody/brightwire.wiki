@@ -5,7 +5,7 @@ There are two versions to choose from:
 * The standard version: `Install-Package BrightWire.Net4`
 * The CUDA version: `Install-Package BrightWire.CUDA.Net4.x64`
 
-The CUDA version includes all the functionality of the standard version but can run most machine learning algorithm on the GPU in addition to the CPU. So if you have a supported NVIDIA GPU the CUDA version of _Bright Wire_ is the one to get.
+The CUDA version includes all the functionality of the standard version but can run most machine learning algorithm on the GPU in addition to the CPU. So if you have a supported NVIDIA GPU ([Kepler or better](https://en.wikipedia.org/wiki/CUDA#GPUs_supported)) the CUDA version of _Bright Wire_ is the one to get.
 
 Note: When using the CUDA version, make sure that the /LinearAlgebra/cuda/kernel.cubin file's is copied to the output directory (Properties/Copy To Output Directory).
 
