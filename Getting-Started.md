@@ -1,13 +1,14 @@
 # Getting Started
 The easiest way to get started with _Bright Wire_ is to install it via Nuget.
 
-There are two versions to choose from:
-* The standard version: `Install-Package BrightWire.Net4`
-* The CUDA version: `Install-Package BrightWire.CUDA.Net4.x64`
+`Install-Package BrightWire.Net4`
 
-The CUDA version includes all the functionality of the standard version but can run most machine learning algorithm on the GPU in addition to the CPU. So if you have a supported NVIDIA GPU ([Kepler or better](https://en.wikipedia.org/wiki/CUDA#GPUs_supported)) the CUDA version of _Bright Wire_ is the one to get.
+If you have a supported NVIDIA GPU ([Kepler or better](https://en.wikipedia.org/wiki/CUDA#GPUs_supported)) you can
+add CUDA support with:
 
-Note: When using the CUDA version, make sure that the /LinearAlgebra/cuda/kernel.ptx file's is copied to the output directory (Properties/Copy To Output Directory).
+`Install-Package BrightWire.CUDA.Net4.x64`
+
+Note: When using CUDA, make sure that the /LinearAlgebra/cuda/kernel.ptx file's is copied to the output directory (Properties/Copy To Output Directory).
 
 # Library Design Goals
 The goal of the library is to provide an easy way to train and execute common machine learning algorithms from within the .NET ecosystem. Also, any machine learning algorithm that uses linear algebra should be executable on the GPU.
