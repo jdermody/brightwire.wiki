@@ -1,3 +1,1 @@
-Still to do...
-
-* Convolutional neural networks
+Additional documentation
