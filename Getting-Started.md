@@ -13,6 +13,9 @@ Note: When using CUDA, make sure that the /LinearAlgebra/cuda/kernel.ptx file's 
 # Library Design Goals
 The goal of the library is to provide an easy way to train and execute common machine learning algorithms from within the .NET ecosystem. Also, any machine learning algorithm that uses linear algebra should be executable on the GPU.
 
+# Tutorials
+Tutorials and a guide to getting started are [available here](http://www.jackdermody.net/brightwire).
+
 # The Advantages of GPU-based Machine Learning
 When using machine learning on small data sets the advantages of GPU based training is small to negative. There are considerable costs involved when moving data around between the CPU and the GPU and if those costs outweigh the cost of computation it is better to keep the computation on the CPU.
 
