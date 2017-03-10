@@ -3,8 +3,7 @@ The easiest way to get started with _Bright Wire_ is to install it via Nuget.
 
 `Install-Package BrightWire.Net4`
 
-If you have a supported NVIDIA GPU ([Kepler or better](https://en.wikipedia.org/wiki/CUDA#GPUs_supported)) you can
-add CUDA support with:
+If you have a supported NVIDIA GPU ([Kepler or better](https://en.wikipedia.org/wiki/CUDA#GPUs_supported)) and have installed [CUDA Toolkit 8](https://developer.nvidia.com/cuda-toolkit) on your machine you can add CUDA support with:
 
 `Install-Package BrightWire.CUDA.Net4.x64`
 
