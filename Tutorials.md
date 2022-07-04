@@ -1,5 +1,3 @@
-## Tutorials
-
 * [Getting Started](https://github.com/jdermody/brightwire/wiki/0.-Getting-Started)
 * [Introduction](https://github.com/jdermody/brightwire/wiki/01.-Introduction)
 * [Classification Overview](https://github.com/jdermody/brightwire/wiki/02.-Classification-Overview)
