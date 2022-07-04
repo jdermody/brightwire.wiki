@@ -1,1 +1,0 @@
-Please see the [project roadmap](https://github.com/jdermody/brightwire/projects/1).
